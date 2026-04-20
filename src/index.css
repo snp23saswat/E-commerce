@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-black text-zinc-100 antialiased;
+  }
+}
+
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-6xl px-4;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-zinc-800 bg-zinc-950/60 shadow-lg shadow-black/30;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-zinc-800 bg-zinc-950 px-4 py-2 text-sm font-semibold text-zinc-100 transition;
+    @apply hover:border-zinc-700 hover:bg-zinc-900;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black;
+    @apply disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply border-blue-500/60 bg-blue-500 text-white hover:bg-blue-400 hover:border-blue-400;
+  }
+
+  .btn-danger {
+    @apply border-red-500/40 bg-red-500/10 text-red-200 hover:bg-red-500/15 hover:border-red-500/60;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-zinc-100 placeholder:text-zinc-500;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black;
+  }
+
+  .pill {
+    @apply inline-flex items-center justify-center rounded-full border border-zinc-800 bg-zinc-950/70 px-3 py-1 text-sm text-zinc-100 transition;
+    @apply hover:border-zinc-700 hover:bg-zinc-900;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black;
+  }
+
+  .pill-active {
+    @apply border-blue-500/60 bg-blue-500/15 text-white;
+  }
+}

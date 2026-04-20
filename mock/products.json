@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Cotton T-Shirt",
+    "price": 19.99,
+    "description": "Soft cotton tee with a relaxed fit.",
+    "category": "men's clothing",
+    "image": "https://images.unsplash.com/photo-1520975958225-47a2a5f1d6b9?auto=format&fit=crop&w=800&q=60",
+    "rating": { "rate": 4.4, "count": 128 }
+  },
+  {
+    "id": 2,
+    "title": "Everyday Sneakers",
+    "price": 54.0,
+    "description": "Lightweight sneakers built for daily wear.",
+    "category": "men's clothing",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=60",
+    "rating": { "rate": 4.2, "count": 91 }
+  },
+  {
+    "id": 3,
+    "title": "Minimal Wrist Watch",
+    "price": 89.5,
+    "description": "Clean, minimal dial with a durable strap.",
+    "category": "jewelery",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=60",
+    "rating": { "rate": 4.6, "count": 214 }
+  },
+  {
+    "id": 4,
+    "title": "Wireless Headphones",
+    "price": 129.99,
+    "description": "Comfortable over-ear headphones with rich sound.",
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1518441902117-f0a7b5f7f20c?auto=format&fit=crop&w=800&q=60",
+    "rating": { "rate": 4.5, "count": 302 }
+  },
+  {
+    "id": 5,
+    "title": "Everyday Tote Bag",
+    "price": 24.75,
+    "description": "Roomy tote bag for work and errands.",
+    "category": "women's clothing",
+    "image": "https://images.unsplash.com/photo-1520975682038-0f2271c1b7b8?auto=format&fit=crop&w=800&q=60",
+    "rating": { "rate": 4.1, "count": 77 }
+  }
+]
