@@ -1,44 +1,75 @@
-# React + Vite
+# E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end e-commerce web app built with React, featuring product browsing, a cart, checkout flow, and a few extra pages (stocks, news) alongside the standard shopping experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Home, Products, and Product Details** pages with routing via `react-router-dom`
+- **Cart & Checkout** flow
+- **Stocks** and **News** sections
+- Form handling and validation with `react-hook-form` + `yup`
+- Global state management via `zustand`
+- API calls via `axios` and `@tanstack/react-query`
+- Smooth animations with `framer-motion`, carousels with `swiper`
+- Toast notifications via `react-toastify`
+- Styled with **Tailwind CSS**
+- Includes a local mock API server (`mock/server.js`, via Express) for development without a real backend
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 18, React Router
+- **Styling:** Tailwind CSS
+- **State/Data:** Zustand, TanStack Query, Axios
+- **Forms:** React Hook Form + Yup
+- **Build tool:** Vite
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18+ recommended) and npm
 
-## APIs (Stocks + News)
-
-### Stock exchange API
-
-- **Base URL**: `https://military-jobye-haiqstudios-14f59639.koyeb.app`
-- **Endpoints**:
-  - `GET /search?q={query}`
-  - `GET /stock?symbol={SYMBOL}&res={num|val}`
-
-If you need to override the base URL (e.g. service is down), set:
-
-```bash
-VITE_STOCKS_API_BASE_URL=https://military-jobye-haiqstudios-14f59639.koyeb.app
-```
-
-### Stock news (Newsfilter)
-
-- **Plans / API key**: `https://newsfilter.io/api-plans`
-- **Query endpoint**: `POST https://api.newsfilter.io/public/actions`
-
-Create a `.env` file in the project root:
+### Installation
 
 ```bash
-VITE_NEWSFILTER_API_KEY=YOUR_KEY_HERE
+git clone https://github.com/snp23saswat/E-commerce.git
+cd E-commerce
+npm install
 ```
 
-Then restart the dev server.
+### Run the app
+
+```bash
+npm run dev
+```
+
+### Run with the mock API (frontend + local backend together)
+
+```bash
+npm run dev:mock
+```
+
+### Other scripts
+
+```bash
+npm run build      # production build
+npm run preview    # preview the production build
+npm run lint        # run ESLint
+npm run mock:api    # run only the mock API server
+```
+
+## Project Structure (partial)
+
+```
+E-commerce/
+├── src/
+│   ├── pages/          # Home, Products, ProductDetails, Cart, Checkout, Stocks, News
+│   ├── components/      # Navbar and shared UI components
+│   └── App.jsx           # Route definitions
+├── mock/
+│   └── server.js         # Express mock API
+└── package.json
+```
+
+## Notes
+
+> Consider adding: what the products/data source is (mock vs. real API), any environment variables needed, and a couple of screenshots or a demo link once deployed.
